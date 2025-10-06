@@ -20,29 +20,12 @@ const WORKER = "https://artelassies.cjmerzbacher.workers.dev";
 const TOKEN_FROM_URL =
   new URLSearchParams(location.search).get("token") || "";
 
-const MEMBERS: Member[] = [
-  {
-    id: "emily",
-    name: "Emily",
-    color: "var(--emily)",
-    avatar: "/avatars/emily.png",
-    habit: "Draw for 20 min",
-  },
-  {
-    id: "jess",
-    name: "Jess",
-    color: "var(--jess)",
-    avatar: "/avatars/jess.png",
-    habit: "Read 10 pages",
-  },
-  {
-    id: "charlotte",
-    name: "Charlotte",
-    color: "var(--char)",
-    avatar: "/avatars/charlotte.png",
-    habit: "Practice guitar",
-  },
-];
+  const BASE = import.meta.env.BASE_URL || '/';
+  const MEMBERS: Member[] = [
+    { id: "emily", name: "Emily", color: "var(--emily)", avatar: BASE + "avatars/emily.png", habit: "Draw for 20 min" },
+    { id: "jess", name: "Jess", color: "var(--jess)", avatar: BASE + "avatars/jess.png", habit: "Read 10 pages" },
+    { id: "charlotte", name: "Charlotte", color: "var(--char)", avatar: BASE + "avatars/charlotte.png", habit: "Practice guitar" },
+  ];
 
 function localDone(id: string, date: string) {
   const raw = localStorage.getItem("als_local") || "{}";
