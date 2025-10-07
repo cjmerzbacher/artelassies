@@ -23,8 +23,8 @@ const TOKEN_FROM_URL =
   const BASE = import.meta.env.BASE_URL || '/';
   const MEMBERS: Member[] = [
     { id: "emily", name: "Emily", color: "var(--emily)", avatar: BASE + "avatars/emily.png", habit: "Draw for 20 min" },
-    { id: "jess", name: "Jess", color: "var(--jess)", avatar: BASE + "avatars/jess.png", habit: "Read 10 pages" },
-    { id: "charlotte", name: "Charlotte", color: "var(--char)", avatar: BASE + "avatars/charlotte.png", habit: "Practice guitar" },
+    { id: "jess", name: "Jess", color: "var(--jess)", avatar: BASE + "avatars/jess.png", habit: "Work on personal website" },
+    { id: "charlotte", name: "Charlotte", color: "var(--char)", avatar: BASE + "avatars/charlotte.png", habit: "Write for 25 minutes" },
   ];
 
 function localDone(id: string, date: string) {
@@ -116,9 +116,6 @@ export default function App() {
           <h1>Artelassies</h1>
           <div className="small">{today}</div>
         </div>
-        <div className="small">
-          Invite link includes a token; keep it private.
-        </div>
       </header>
 
       {loading && <p>Loading…</p>}
@@ -167,7 +164,7 @@ export default function App() {
                         refresh();
                       }}
                     >
-                      Check in
+                      Create
                     </button>
                     <div className="streak">🔥 {streak}</div>
                     <DotRow member={m} days={daylist} />
@@ -180,10 +177,9 @@ export default function App() {
       )}
 
       <footer className="footer small">
-        Colors — Emily <span style={{ color: "var(--emily)" }}>●</span>,
-        Jess <span style={{ color: "var(--jess)" }}>●</span>, Charlotte{" "}
-        <span style={{ color: "var(--char)" }}>●</span>. Rounded corners,
-        tiny shadows, no doodles.
+        Created by Charlotte{" "}
+        <span style={{ color: "var(--char)" }}>●</span> for Emily <span style={{ color: "var(--emily)" }}>●</span>  
+        and Jess <span style={{ color: "var(--jess)" }}>●</span>
       </footer>
     </div>
   );

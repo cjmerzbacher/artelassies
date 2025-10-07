@@ -25,12 +25,12 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: Lora, system-ui, serif;
 }
 
 h1,
 h2 {
-  font-family: Pangolin, cursive;
+  font-family: Playwrite US Modern, cursive;
   margin: 0;
 }
 
@@ -101,6 +101,7 @@ h2 {
   font-weight: 600;
   cursor: pointer;
   color: #fff;
+  font-family: Lora, serif;
 }
 
 .btn:focus {
